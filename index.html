@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thunder Gee creates professional websites for businesses and schools, and designs certificates.">
+  <meta name="theme-color" content="#101827">
+  <title>Thunder Gee | Websites & Certificate Design</title>
+  <style>
+    :root {
+      --navy: #101827;
+      --navy-2: #172338;
+      --gold: #f5b942;
+      --cream: #f7f5ef;
+      --ink: #182230;
+      --muted: #aab4c3;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink); background: var(--cream); line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    header { background: var(--navy); color: var(--white); }
+    nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 900; font-size: 1.35rem; letter-spacing: .3px; }
+    .brand span { color: var(--gold); }
+    .navlinks { display: flex; align-items: center; gap: 28px; color: #d6dce5; font-size: .95rem; }
+    .navlinks a:hover { color: var(--gold); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 13px 20px; border-radius: 8px; font-weight: 800; transition: .2s ease;
+    }
+    .btn-gold { background: var(--gold); color: #17202c; }
+    .btn-gold:hover { transform: translateY(-2px); filter: brightness(1.05); }
+    .btn-outline { border: 1px solid #667286; color: white; }
+    .hero { padding: 92px 0 100px; color: white; background:
+      radial-gradient(circle at 82% 22%, rgba(245,185,66,.18), transparent 28%),
+      linear-gradient(135deg, var(--navy), #1a2b43); }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: 55px; }
+    .eyebrow { color: var(--gold); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.04; margin: 15px 0 22px; letter-spacing: -2px; }
+    h1 span { color: var(--gold); }
+    .hero p { color: #c5ceda; max-width: 620px; font-size: 1.12rem; margin-bottom: 30px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; }
+    .hero-card {
+      border: 1px solid rgba(255,255,255,.14); border-radius: 22px; padding: 30px;
+      background: rgba(255,255,255,.06); box-shadow: 0 25px 70px rgba(0,0,0,.18);
+    }
+    .monogram { width: 86px; height: 86px; border-radius: 22px; display: grid; place-items: center;
+      background: var(--gold); color: var(--navy); font-size: 2rem; font-weight: 950; margin-bottom: 25px; }
+    .hero-card h2 { margin: 0 0 8px; font-size: 1.5rem; }
+    .hero-card p { font-size: .98rem; margin: 0; }
+    section { padding: 82px 0; }
+    .section-head { max-width: 680px; margin-bottom: 35px; }
+    .section-head .eyebrow { color: #a66d00; }
+    h2.section-title { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 10px 0 12px; color: var(--navy); }
+    .section-head p { color: #657080; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service {
+      background: white; border: 1px solid #e8e5dc; border-radius: 16px; padding: 27px;
+      box-shadow: 0 8px 25px rgba(20,30,45,.04);
+    }
+    .service-icon { width: 50px; height: 50px; display: grid; place-items: center; border-radius: 13px;
+      background: #fff2d4; font-size: 1.45rem; margin-bottom: 18px; }
+    .service h3 { margin: 0 0 9px; color: var(--navy); font-size: 1.2rem; }
+    .service p { color: #667181; margin: 0; font-size: .96rem; }
+    .about { background: #ece9df; }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: center; }
+    .about-mark { min-height: 280px; display: grid; place-items: center; border-radius: 20px;
+      background: var(--navy); color: var(--gold); font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 950; letter-spacing: -4px; }
+    .about-copy h2 { color: var(--navy); font-size: 2.4rem; line-height: 1.15; margin: 10px 0 16px; }
+    .about-copy p { color: #5f6977; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: step; }
+    .step { padding: 23px; border-left: 3px solid var(--gold); background: white; border-radius: 0 12px 12px 0; }
+    .step strong { display: block; color: var(--navy); margin-bottom: 6px; }
+    .step p { margin: 0; color: #687382; font-size: .94rem; }
+    .contact { background: var(--navy); color: white; }
+    .contact .section-title { color: white; }
+    .contact .section-head p { color: #bdc7d5; }
+    .contact-panel { border: 1px solid rgba(255,255,255,.14); background: var(--navy-2); border-radius: 18px;
+      padding: 30px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .contact-panel h3 { margin: 0 0 5px; font-size: 1.35rem; }
+    .contact-panel p { color: #bdc7d5; margin: 0; }
+    footer { background: #0b1220; color: #9da9b9; padding: 24px 0; font-size: .9rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    .whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 10; border-radius: 999px;
+      background: #20c76a; color: #062b16; padding: 14px 18px; font-weight: 900; box-shadow: 0 8px 24px #0003; }
+    @media (max-width: 760px) {
+      .navlinks { display: none; }
+      .hero { padding: 65px 0 75px; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 32px; }
+      .cards, .steps { grid-template-columns: 1fr; }
+      section { padding: 62px 0; }
+      .contact-panel { align-items: flex-start; flex-direction: column; }
+      .about-mark { min-height: 190px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">THUNDER<span> GEE.</span></a>
+        <div class="navlinks">
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#process">How it works</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="btn btn-gold" href="https://wa.me/233504667570?text=Hello%20Thunder%20Gee%2C%20I%20am%20interested%20in%20your%20services.">Let's talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Digital solutions • Creative design</div>
+          <h1>Ideas into a <span>powerful</span> online presence.</h1>
+          <p>I'm Thunder Gee. I create websites for businesses and schools, and design certificates that give your work a professional finish.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="https://wa.me/233504667570?text=Hello%20Thunder%20Gee%2C%20I%20would%20like%20to%20discuss%20a%20project.">Start a project on WhatsApp</a>
+            <a class="btn btn-outline" href="#services">Explore my services</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="monogram">TG</div>
+          <h2>THUNDER GEE</h2>
+          <p>Website creation for businesses and schools, plus custom certificate design.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What I do</div>
+          <h2 class="section-title">Services to help your ideas stand out.</h2>
+          <p>Whether you need a website to introduce your organisation or a certificate for a special achievement, I can help bring your idea to life.</p>
+        </div>
+        <div class="cards">
+          <article class="service">
+            <div class="service-icon">🌐</div>
+            <h3>Business Websites</h3>
+            <p>Professional websites that help businesses present their services, share contact details and connect with customers online.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon">🏫</div>
+            <h3>School Websites</h3>
+            <p>Clear, welcoming websites for schools to introduce their institution, share important information and communicate with their community.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon">🏅</div>
+            <h3>Certificate Design</h3>
+            <p>Custom certificate designs for awards, recognition, participation, completion and other special occasions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-mark">TG.</div>
+        <div class="about-copy">
+          <div class="eyebrow">About me</div>
+          <h2>I'm Thunder Gee — let's make your next idea real.</h2>
+          <p>I help businesses and schools build a professional presence online. I also create certificate designs for people and organisations that want to recognise achievement in a polished way.</p>
+          <p>Have an idea in mind? Tell me what you need, and let's discuss how to make it happen.</p>
+          <a class="btn btn-gold" href="https://wa.me/233504667570?text=Hello%20Thunder%20Gee%2C%20I%20have%20a%20project%20idea.">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Simple process</div>
+          <h2 class="section-title">From your idea to the finished work.</h2>
+          <p>Getting started is simple. Reach out and explain what you have in mind.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><strong>1. Tell me what you need</strong><p>Share your website or certificate idea and the details you want included.</p></div>
+          <div class="step"><strong>2. Discuss the project</strong><p>We'll talk through the requirements, design direction, timeline and price.</p></div>
+          <div class="step"><strong>3. Bring it to life</strong><p>I'll work on the agreed project and keep you informed as it takes shape.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Get in touch</div>
+          <h2 class="section-title">Have a project in mind?</h2>
+          <p>Contact Thunder Gee by WhatsApp or phone call. I'd be happy to hear what you want to create.</p>
+        </div>
+        <div class="contact-panel">
+          <div>
+            <h3>Let's talk about your project.</h3>
+            <p>WhatsApp & phone calls: <strong>050 466 7570</strong></p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-gold" href="https://wa.me/233504667570?text=Hello%20Thunder%20Gee%2C%20I%20am%20contacting%20you%20about%20your%20services.">Message on WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+233504667570">Call me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Thunder Gee. All rights reserved.</span>
+      <span>Websites • School & Business Solutions • Certificate Design</span>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/233504667570?text=Hello%20Thunder%20Gee!" aria-label="Chat with Thunder Gee on WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
